@@ -1,5 +1,5 @@
 class Product {
-  String _name = " ";
+  final String _name = "";
   double _price = 0;
   get getname => _name;
   get getprice => _price;
